@@ -32,6 +32,8 @@ from app.services.metals import MetalsPriceError, fetch_india_metal_prices, pric
 from app.services.notifications import generate_renewal_notifications
 from app.models import Asset, AssetType, KiteConnection, User
 
+import utils.transport
+import utils.session
 scheduler = BackgroundScheduler()
 
 
